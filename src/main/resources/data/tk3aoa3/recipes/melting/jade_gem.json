@@ -1,0 +1,7 @@
+{
+  "type": "tconstruct:melting",
+  "ingredient": { "item": "aoa3:jade" },
+  "result": { "fluid": "tk3aoa3:molten_jade", "amount": 100 },
+  "temperature": 850,
+  "time": 65
+}

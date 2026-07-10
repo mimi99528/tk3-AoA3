@@ -1,0 +1,8 @@
+{
+  "type": "tconstruct:casting_table",
+  "cast": { "item": "tconstruct:ingot_cast" },
+  "cast_consumed": false,
+  "cooling_time": 75,
+  "fluid": { "amount": 90, "fluid": "tk3aoa3:molten_shyrestone" },
+  "result": "aoa3:shyrestone_ingot"
+}

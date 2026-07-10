@@ -1,0 +1,21 @@
+{
+  "level_display": "tconstruct:default",
+  "modules": [
+    {
+      "type": "tconstruct:mob_effect",
+      "chance": {
+        "each_level": 0.1,
+        "flat": 0.1
+      },
+      "effect": "minecraft:wither",
+      "level": {
+        "flat": 1.0
+      },
+      "time": {
+        "flat": 60.0,
+        "each_level": 40.0
+      }
+    }
+  ],
+  "tooltip_display": "always"
+}

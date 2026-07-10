@@ -1,0 +1,7 @@
+{
+  "type": "tconstruct:melting",
+  "ingredient": { "item": "aoa3:emberstone_ingot" },
+  "result": { "fluid": "tk3aoa3:molten_emberstone", "amount": 90 },
+  "temperature": 900,
+  "time": 70
+}

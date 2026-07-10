@@ -1,0 +1,7 @@
+{
+  "type": "tconstruct:melting",
+  "ingredient": { "item": "aoa3:ghastly_ingot" },
+  "result": { "fluid": "tk3aoa3:molten_ghastly", "amount": 90 },
+  "temperature": 800,
+  "time": 60
+}

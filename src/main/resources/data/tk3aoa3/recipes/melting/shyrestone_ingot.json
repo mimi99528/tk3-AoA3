@@ -1,0 +1,7 @@
+{
+  "type": "tconstruct:melting",
+  "ingredient": { "item": "aoa3:shyrestone_ingot" },
+  "result": { "fluid": "tk3aoa3:molten_shyrestone", "amount": 90 },
+  "temperature": 1000,
+  "time": 85
+}

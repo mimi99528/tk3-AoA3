@@ -1,0 +1,10 @@
+{
+  "condition": { "type": "forge:mod_loaded", "modid": "aoa3" },
+  "craftable": true,
+  "tier": 4,
+  "sortOrder": 11,
+  "hidden": false,
+  "traits": [
+    { "name": "tk3aoa3:brutal", "level": 1 }
+  ]
+}

@@ -1,0 +1,7 @@
+{
+  "type": "tconstruct:melting",
+  "ingredient": { "item": "aoa3:baronyte_ingot" },
+  "result": { "fluid": "tk3aoa3:molten_baronyte", "amount": 90 },
+  "temperature": 850,
+  "time": 65
+}

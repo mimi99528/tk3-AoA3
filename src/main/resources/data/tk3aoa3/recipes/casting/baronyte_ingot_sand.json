@@ -1,0 +1,8 @@
+{
+  "type": "tconstruct:casting_table",
+  "cast": { "item": "tconstruct:ingot_sand_cast" },
+  "cast_consumed": true,
+  "cooling_time": 58,
+  "fluid": { "amount": 90, "fluid": "tk3aoa3:molten_baronyte" },
+  "result": "aoa3:baronyte_ingot"
+}

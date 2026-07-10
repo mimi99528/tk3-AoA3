@@ -1,0 +1,7 @@
+{
+  "type": "tconstruct:melting",
+  "ingredient": { "item": "aoa3:limonite_ingot" },
+  "result": { "fluid": "tk3aoa3:molten_limonite", "amount": 90 },
+  "temperature": 700,
+  "time": 55
+}

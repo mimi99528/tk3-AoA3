@@ -1,0 +1,7 @@
+{
+  "type": "tconstruct:melting",
+  "ingredient": { "item": "aoa3:blazium_ingot" },
+  "result": { "fluid": "tk3aoa3:molten_blazium", "amount": 90 },
+  "temperature": 950,
+  "time": 75
+}

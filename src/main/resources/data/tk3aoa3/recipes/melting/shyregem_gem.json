@@ -1,0 +1,7 @@
+{
+  "type": "tconstruct:melting",
+  "ingredient": { "item": "aoa3:shyregem" },
+  "result": { "fluid": "tk3aoa3:molten_shyregem", "amount": 100 },
+  "temperature": 1000,
+  "time": 90
+}

@@ -1,0 +1,10 @@
+{
+  "default": [
+    { "level": 1, "name": "tconstruct:overlord" }
+  ],
+  "perStat": {
+    "tconstruct:head": [
+      { "level": 1, "name": "tk3aoa3:demolishing" }
+    ]
+  }
+}

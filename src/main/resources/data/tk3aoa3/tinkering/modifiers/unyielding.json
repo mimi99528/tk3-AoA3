@@ -1,0 +1,10 @@
+{
+  "level_display": "tconstruct:default",
+  "modules": [
+    {
+      "type": "tconstruct:reduce_tool_damage",
+      "each_level": 0.1
+    }
+  ],
+  "tooltip_display": "always"
+}

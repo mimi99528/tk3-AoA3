@@ -1,0 +1,8 @@
+{
+  "type": "tconstruct:casting_table",
+  "cast": { "item": "tconstruct:gem_sand_cast" },
+  "cast_consumed": true,
+  "cooling_time": 70,
+  "fluid": { "amount": 100, "fluid": "tk3aoa3:molten_bloodstone" },
+  "result": "aoa3:bloodstone"
+}

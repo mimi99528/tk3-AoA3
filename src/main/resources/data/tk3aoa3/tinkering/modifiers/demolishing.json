@@ -1,0 +1,18 @@
+{
+  "level_display": "tconstruct:default",
+  "modules": [
+    {
+      "type": "tconstruct:knockback",
+      "allow": "melee",
+      "each_level": 1.0
+    },
+    {
+      "type": "tconstruct:attribute",
+      "attribute": "minecraft:generic.attack_knockback",
+      "each_level": 1.5,
+      "operation": "addition",
+      "slots": ["mainhand"]
+    }
+  ],
+  "tooltip_display": "always"
+}
