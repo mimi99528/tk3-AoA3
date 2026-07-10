@@ -1,0 +1,10 @@
+{
+  "condition": {
+    "type": "forge:mod_loaded",
+    "modid": "aoa3"
+  },
+  "craftable": true,
+  "tier": 3,
+  "sortOrder": 7,
+  "hidden": false
+}
